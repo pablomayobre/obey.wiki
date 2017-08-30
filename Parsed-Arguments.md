@@ -1,6 +1,6 @@
 This is one of the cool parts of OBEY! OBEY parses the command line arguments so that you can easily create more complex command line utilities.
 
-The table you get in your commands (`parsed`) has the following entries:
+The table you get in your commands (`parsed`) or which you can find in the global `obey.parsed`, has the following entries:
 
 ### `parsed.obey`
 
