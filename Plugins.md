@@ -4,7 +4,7 @@ There are various ways to search for OBEY plugins, the recommended one is to sea
 
 Once you find a plugin, you can install it in your PC. Generally this is done using LuaRocks, but the only limitation is that the plugin must be in the `package.path`.
 
-> For more information on what OBEY considers a Plugin read Authoring Plugins.
+> For more information on what OBEY considers a Plugin read [_Create a Plugin_](https://github.com/Positive07/obey/wiki/Create-a-Plugin).
 
 ## Load plugins
 
