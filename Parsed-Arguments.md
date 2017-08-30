@@ -3,7 +3,7 @@
 As described in the [Usage](https://github.com/Positive07/obey/wiki/Usage) section, when you run `obey` in the command line, OBEY does the following:
 
 * If the first argument is not one of the Built-in commands then
-* It loads the `commands.lua` file and gets the returned table (_Commands table_)
+* It loads the [`commands.lua`](https://github.com/Positive07/obey/wiki/Usage#commandslua) file and gets the returned table (_Commands table_)
 * It then uses the first argument as a key, and gets matching method from the _Commands table_ (_Command_)
 * OBEY parses all the arguments that follow after and creates the Parsed Arguments table
 * Then the _Command_ gets called with the Parsed Arguments as argument
