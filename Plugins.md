@@ -8,7 +8,7 @@ Once you find a plugin, you can install it in your PC. Generally this is done us
 
 ## Load plugins
 
-Once you installed a plugin you can use it in your `commands.lua` file by calling:
+Once you installed a plugin you can use it in your [`commands.lua`](https://github.com/Positive07/obey/wiki/Usage#commandslua) file by calling:
 
 ```lua
 local plugin = obey.plugins.load 'your-plugin-name'
