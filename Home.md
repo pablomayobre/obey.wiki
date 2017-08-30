@@ -1,14 +1,24 @@
-Welcome to the obey wiki!
+## Welcome!
 
-## Internal Workings
+There are a few things you can check out in this wiki, and that depends on what you wanna do!
 
-To begin to explain how to use OBEY, I recommend you to get familiar on how it works internally. This section offers a simple explanation on how it all works (the source is nice too).
+## Install and get familiar
 
-When you execute `obey` in the command line, OBEY does the following:
+Well first go to the _Install_ section.
 
-* First it parses all the arguments into a [_Parsed Arguments_](https://github.com/Positive07/obey/wiki/Parsed-Arguments) object (`parsed`).
-* Then uses the [`parsed.type`](https://github.com/Positive07/obey/wiki/Parsed-Arguments#parsedtype) entry to see if it should run a [_Built-in command_](https://github.com/Positive07/obey/wiki/Usage#built-in-commands) or an _Order_
-* If it is a Built-in command then the command is executed and OBEY terminates.
-* Otherwise, OBEY loads [`commands.lua`](https://github.com/Positive07/obey/wiki/Usage#commandslua) and gets the returned table (`commands`)
-* Then it searches for an entry in the `commands` table which matches the key [`parsed.order`](https://github.com/Positive07/obey/wiki/Parsed-Arguments#parsedorder) this method is the `order` to execute.
-* The `order` is then called with `parsed` as the only argument.
+Once you have installed OBEY in your computer I suggest you check out the _Internal Workings_ section.
+
+After that you can read the _Usage_ without problems!
+
+## APIs provided by OBEY
+
+Obey provides a few APIs, through the `obey` global object. You can read about those in the sections:
+
+* _Execute_
+* _Tasks and Promises_
+* _Plugins_
+* _Parsed Arguments_ **(This one is really important!)**
+
+## Plugins
+
+This is a great part of OBEY, you can read about how to use _Plugins_ or how to _Create a Plugin_
