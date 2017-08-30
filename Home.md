@@ -1,1 +1,14 @@
 Welcome to the obey wiki!
+
+## Internal Workings
+
+To begin to explain how to use OBEY, I recommend you to get familiar on how it works internally. This section offers a simple explanation on how it all works (the source is nice too).
+
+When you execute `obey` in the command line, OBEY does the following:
+
+* First it parses all the arguments into a Parsed Arguments object (`parsed`).
+* Then uses the `parsed.type` entry to see if it should run a Built-in command or a _Command_
+* If it is a Built-in command then the command is executed and OBEY terminates.
+* Otherwise, OBEY loads `commands.lua` and gets the returned table (`commands`)
+* Then it searches for an entry in the `commands` table which matches the key `parsed.command` (`order`)
+* The `order` is then called with `parsed` as the only argument.
