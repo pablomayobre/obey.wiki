@@ -1,7 +1,7 @@
 ## Luarocks install
 The recommended way of installing OBEY is through LuaRocks.
 
-```
+```shell
 luarocks install obey
 ```
 
@@ -17,7 +17,7 @@ There are a few reasons for this:
 
 If you want to install a fork of this repository which isn't in LuaRocks, you can clone the repository in your computer:
 
-```
+```shell
 git clone git@github.com:Positive07/obey.git
 ```
 
@@ -25,7 +25,7 @@ git clone git@github.com:Positive07/obey.git
 
 Go to the `obey` folder and run
 
-```
+```shell
 luarocks make obey-x.x.x-x.rockspec
 ```
 
@@ -43,15 +43,15 @@ Now that you have been warned, you can use the following steps:
 
 Clone the repository in your computer using:
 
-```
+```shell
 git clone git@github.com:Positive07/obey.git
 ```
 
-Download the `install.lua` script found in this Gist and drop it next to the `obey-x.x.x-x.rockspec` file.
+Download the `install.lua` script found in [this Gist](https://gist.github.com/Positive07/84935cf72652a6ce3c0faa178ea0ea99) and drop it next to the `obey-x.x.x-x.rockspec` file.
 
 Open your terminal in that same path and execute the following command:
 
-```
+```shell
 lua install.lua "absolute:/path to/where/you/want/to/install/obey"
 ```
 
