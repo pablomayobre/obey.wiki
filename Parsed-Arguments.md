@@ -14,7 +14,7 @@ This is the name used to execute `obey`, if you change `obey` name to say `disob
 
 This argument specify the type of command obey is gonna execute, the types are `help`, `list`, `version` or `run`. The first ones correspond to the [_Built-in commands_](https://github.com/Positive07/obey/wiki/Usage#built-in-commands) while the later is used when running an `order`
 
-### `parsed.command`
+### `parsed.order`
 
 This entry has the name of the `order` currently being executed. You probably don't need this but OBEY uses it to search inside the _Commands table_
 
