@@ -59,7 +59,7 @@ obey example --name"value"
 obey example --name'value'
 ```
 
-```
+```lua
 parsed.flags = {
   { type="Named Argument", name="name", value="value" }
 }
