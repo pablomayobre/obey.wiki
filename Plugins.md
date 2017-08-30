@@ -1,6 +1,6 @@
 ## Install plugins
 
-There are various ways to search for OBEY plugins, the recommended one is to search Github using the query `topic:obey`.
+There are various ways to search for OBEY plugins, the recommended one is to search Github using the query [`topic:obey`](https://github.com/search?utf8=%E2%9C%93&q=topic%3Aobey&type=).
 
 Once you find a plugin, you can install it in your PC. Generally this is done using LuaRocks, but the only limitation is that the plugin must be in the `package.path`.
 
