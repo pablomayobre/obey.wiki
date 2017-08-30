@@ -1,6 +1,6 @@
 ## Internal workings
 
-As described in the Usage section, when you run `obey` in the command line, OBEY does the following:
+As described in the [Usage](https://github.com/Positive07/obey/wiki/Usage) section, when you run `obey` in the command line, OBEY does the following:
 
 * If the first argument is not one of the Built-in commands then
 * It loads the `commands.lua` file and gets the returned table (_Commands table_)
