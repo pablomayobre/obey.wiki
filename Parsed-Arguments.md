@@ -75,7 +75,7 @@ They are more complex than named arguments, they have positional and repetition 
 obey example -vhhhva="hello"
 ```
 
-```
+```lua
 parsed.flags = {
   {
     type = "Short Flag",
@@ -95,7 +95,7 @@ This are the most common case, anything that isn't a Named Argument or a Short F
 obey hello world
 ```
 
-```
+```lua
 parsed.flags = {
   { type="Argument", value="world" }
 }
