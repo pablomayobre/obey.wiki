@@ -1,16 +1,6 @@
-## Internal workings
-
-As described in the [Usage](https://github.com/Positive07/obey/wiki/Usage) section, when you run `obey` in the command line, OBEY does the following:
-
-* If the first argument is not one of the Built-in commands then
-* It loads the [`commands.lua`](https://github.com/Positive07/obey/wiki/Usage#commandslua) file and gets the returned table (_Commands table_)
-* It then uses the first argument as a key, and gets matching method from the _Commands table_ (_Command_)
-* OBEY parses all the arguments that follow after and creates the Parsed Arguments table
-* Then the _Command_ gets called with the Parsed Arguments as argument
-
 ## Parsed Arguments
 
-This is the great part, OBEY parses the arguments so that you can easily create more complex command line utilities.
+This is one of the cool parts of OBEY! OBEY parses the command line arguments so that you can easily create more complex command line utilities.
 
 The table you get in your commands (`parsed`) has the following entries:
 
