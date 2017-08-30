@@ -1,5 +1,3 @@
-## Parsed Arguments
-
 This is one of the cool parts of OBEY! OBEY parses the command line arguments so that you can easily create more complex command line utilities.
 
 The table you get in your commands (`parsed`) has the following entries:
@@ -12,9 +10,13 @@ This are all the arguments that are used to execute OBEY, so the first one is Lu
 
 This is the name used to execute `obey`, if you change `obey` name to say `disobey` this entry will be `disobey` instead of `obey`. This entry is used in the `--help` and `--list` [Built-in commands](https://github.com/Positive07/obey/wiki/Usage#built-in-commands).
 
+### `parsed.type`
+
+This argument specify the type of command obey is gonna execute, the types are `help`, `list`, `version` or `run`. The first ones correspond to the [_Built-in commands_](https://github.com/Positive07/obey/wiki/Usage#built-in-commands) while the later is used when running an `order`
+
 ### `parsed.command`
 
-This entry has the name of the command currently being executed. You probably don't need this but OBEY uses it to search inside the _Commands table_
+This entry has the name of the `order` currently being executed. You probably don't need this but OBEY uses it to search inside the _Commands table_
 
 ### `parsed.args`
 
@@ -79,7 +81,7 @@ parsed.flags = {
 
 **Argument**
 
-This are the most common case, anything that isn't a Named Argument or a Short Flag is just an Argument, so they only have a value.
+This are the most common case, anything that isn't a **Named Argument** or a **Short Flag** is just an **Argument**, so they only have a value.
 
 ```
 obey hello world
