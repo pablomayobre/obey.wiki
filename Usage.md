@@ -35,7 +35,7 @@ $> obey hello world
 Hello world!
 ```
 
-OBEY takes the first argument passed to it as a command name, and searches inside of the table returned by `commands.lua` for a matching key, once the item is found, the function is called with the Parsed Arguments as the only argument
+OBEY takes the first argument passed to it as a command name, and searches inside of the table returned by `commands.lua` for a matching key, once the item is found, the function is called with the [Parsed Arguments](https://github.com/Positive07/obey/wiki/Parsed-Arguments#parsed-arguments) as the only argument
 
 ## Built-in commands
 
