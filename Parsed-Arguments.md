@@ -20,7 +20,7 @@ This are all the arguments that are used to execute OBEY, so the first one is Lu
 
 ### `parsed.app`
 
-This is the name used to execute `obey`, if you change `obey` name to say `disobey` this entry will be `disobey` instead of `obey`. This entry is used in the `--help` and `--list` Built-in commands.
+This is the name used to execute `obey`, if you change `obey` name to say `disobey` this entry will be `disobey` instead of `obey`. This entry is used in the `--help` and `--list` [Built-in commands](https://github.com/Positive07/obey/wiki/Usage#built-in-commands).
 
 ### `parsed.command`
 
