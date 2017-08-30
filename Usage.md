@@ -4,7 +4,7 @@ First you will need to write a `commands.lua` file.
 
 There are no rules about the contents of this file, you may do anything you please inside of it.
 
-The only requirement is that you return a table with methods, so for example:
+The only requirement is that you return a table with methods (normally called `orders`), so for example:
 ```lua
 local commands = {} --This is the table
 
@@ -19,11 +19,15 @@ end
 return commands --And finally return the table
 ```
 
+The `orders` will be given one argument which will be the `parsed` table as described in the Internal Workings section.
+
+This `parsed` table has a common format which can be found in the [_Parsed Arguments_](https://github.com/Positive07/obey/wiki/Parsed-Arguments) section of the wiki 
+
 ## Console
 
 Once you have your `commands.lua` file, fire up your console (all of them should work).
 
-On the console you can write `obey`, followed by the command to execute, and its arguments.
+On the console you can write `obey`, followed by the name of the `order` you want to execute, and any other argument needed.
 
 So for the above `commands.lua` file, the possible commands are `example` and `hello`.
 
@@ -34,8 +38,6 @@ example
 $> obey hello world
 Hello world!
 ```
-
-OBEY takes the first argument passed to it as a command name, and searches inside of the table returned by `commands.lua` for a matching key, once the item is found, the function is called with the [Parsed Arguments](https://github.com/Positive07/obey/wiki/Parsed-Arguments#parsed-arguments) as the only argument
 
 ## Built-in commands
 
