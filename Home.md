@@ -15,7 +15,6 @@ After that you can read the [_Usage_](https://github.com/Positive07/obey/wiki/Us
 Obey provides a few APIs, through the `obey` global object. You can read about those in the sections:
 
 * [_Execute_](https://github.com/Positive07/obey/wiki/Execute): This functions provide alternatives to `xpcall`, `pcall`, `setfenv` and `getfenv`.
-* [_Tasks and Promises_](https://github.com/Positive07/obey/wiki/Tasks-and-Promises): This utilities help you chain operations in a simple way, for complex workflows.
 * [_Plugins_](https://github.com/Positive07/obey/wiki/Plugins): Plugins allow you to add functionality to OBEY.
 * [_Parsed Arguments_](https://github.com/Positive07/obey/wiki/Parsed-Arguments): OBEY parses the command line arguments and provides you with really useful information about them.
 
