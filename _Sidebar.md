@@ -7,7 +7,6 @@
 ### APIs
 * [**Parsed Arguments**](https://github.com/Positive07/obey/wiki/Parsed-Arguments)
 * [**Execute**](https://github.com/Positive07/obey/wiki/Execute)
-* [**Tasks and Promises**](https://github.com/Positive07/obey/wiki/Tasks-and-Promises)
 * [**Plugins**](https://github.com/Positive07/obey/wiki/Plugins)
 ### Plugins
 * [**Plugins**](https://github.com/Positive07/obey/wiki/Plugins)
